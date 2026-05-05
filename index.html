@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculator Layout</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div
+      class="container vh-100 d-flex justify-content-center align-items-center"
+    >
+      <div class="w-100 h-100 d-flex flex-column gap-2 p-3 text-success">
+        <div
+          class="flex-grow-1 d-flex align-items-end justify-content-end p-3 border rounded"
+        >
+          <h2 id="a" class="a">0</h2>
+        </div>
+
+        <!-- ROW 1 -->
+        <div class="d-flex gap-2">
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="C"
+          >
+            C
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            ()
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="%"
+          >
+            %
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="/"
+          >
+            /
+          </div>
+        </div>
+
+        <!-- ROW 2 -->
+        <div class="d-flex gap-2">
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            7
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            8
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            9
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="*"
+          >
+            *
+          </div>
+        </div>
+
+        <!-- ROW 3 -->
+        <div class="d-flex gap-2">
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            4
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            5
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            6
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="-"
+          >
+            -
+          </div>
+        </div>
+
+        <!-- ROW 4 -->
+        <div class="d-flex gap-2">
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            1
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            2
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            3
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="+"
+          >
+            +
+          </div>
+        </div>
+
+        <!-- ROW 5 -->
+        <div class="d-flex gap-2">
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+          >
+            0
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="."
+          >
+            .
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="="
+          >
+            =
+          </div>
+          <div
+            class="flex-fill btn-box shadow rounded d-flex align-items-center justify-content-center"
+            data-value="DEL"
+          >
+            DEL
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

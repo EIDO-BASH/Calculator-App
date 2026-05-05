@@ -1,0 +1,14 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.btn-box {
+  height: 70px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.btn-box:hover {
+  background: #f1f1f1;
+}
