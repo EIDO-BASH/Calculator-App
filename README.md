@@ -13,7 +13,7 @@ a. HTML
 b. CSS
 c. JavaScript
 
-## TAKEAWAY
+## What I learnt
 a. Event delegation
 b. Input validation
 c. Logic handling in JavaScript
