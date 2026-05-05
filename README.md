@@ -4,16 +4,16 @@
 A simple calculator that performs basic arithmetic operations with real-time input handling.
 
 ## Features
-a. Addition, subtraction, multiplication, division
-b. Clear/reset functionality
-c. Handles invalid inputs
+- Addition, subtraction, multiplication, division
+- Clear/reset functionality
+- Handles invalid inputs
 
 ## Tech Stack
-a. HTML
-b. CSS
-c. JavaScript
+- HTML
+- CSS
+- JavaScript
 
 ## What I learnt
-a. Event delegation
-b. Input validation
-c. Logic handling in JavaScript
+- Event delegation
+- Input validation
+- Logic handling in JavaScript
